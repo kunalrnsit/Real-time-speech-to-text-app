@@ -1,0 +1,28 @@
+{
+  "name": "realtime-speech-to-text",
+  "version": "1.0.0",
+  "description": "Real-time multilingual (Hindi + English / Hinglish) speech-to-text web app with PostgreSQL-backed transcription history and CRUD dashboard",
+  "type": "module",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["speech-to-text", "gemini-live", "realtime", "hinglish", "postgresql", "websocket"],
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "pg": "^8.23.1",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  }
+}
